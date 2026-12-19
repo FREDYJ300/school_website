@@ -1,80 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
-    
 <head>
-  <title>Students Life</title>
-  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
-  <link rel="stylesheet" type="text/css" href="css/style1.css" />
-  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Life | Karibu Shule</title>
+  <meta name="description" content="Technology and extracurricular activities at Karibu Shule.">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style1.css">
 </head>
-
-
 <body>
 
-	<div class="row">
+  <nav class="navbar navbar-expand-lg site-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <!-- Replace the KS badge with <img src="pic/logo.png" alt="Karibu Shule logo" height="40"> when you have a logo -->
+        <span class="brand-mark" aria-hidden="true">KS</span>Karibu Shule
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="Academics.html">Academics</a></li>
+            <li class="nav-item"><a class="nav-link active" href="Students_life.html" aria-current="page">Student Life</a></li>
+            <li class="nav-item"><a class="nav-link" href="About_Us.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="Contacts.html">Contacts</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-		<div class="col-3">
-		LOGO HERE
-		</div>
-		
-		<div class="col-3">
-		</div>
-		
-		<div class="col-6">
-			<button class="Navbutton" onclick="document.location='index.html'">Home</button>
-			<button class="Navbutton" onclick="document.location='Academics.html'">Academics</button>
-			<button class="Navbutton" onclick="document.location='Students_life.html'">Students Life</button>
-			<button class="Navbutton" onclick="document.location='About_Us.html'">About Us</button>
-			<button class="Navbutton" onclick="document.location='Contacts.html'">Contacts</button>
-		</div>
-		
-	</div>
+  <main>
+    <header class="page-header">
+      <div class="container">
+        <h1>Student Life</h1>
+        <p>Learning continues outside the classroom.</p>
+      </div>
+    </header>
 
-	<div class="animation">
-		
-			
-	</div>
+    <section class="section">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Student Life Overview</h2>
+          <p class="section-intro">Add a short description of daily life for students at the school.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <article class="card feature-card">
+              <img src="pic/home3.jpg" class="card-img-top" alt="">
+              <div class="card-body">
+                <h3 class="h5 card-title">Technology</h3>
+                <p class="card-text placeholder-note">Describe computer lessons, labs and digital learning here.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card feature-card">
+              <img src="pic/home2.jpg" class="card-img-top" alt="">
+              <div class="card-body">
+                <h3 class="h5 card-title">Extracurricular</h3>
+                <p class="card-text placeholder-note">List clubs, sports, music and other activities here.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-	<div> 
-	
-		<p><CENTER>Student Life Overview</CENTER></p>
-		
-		
-		<div class="row" style="margin:0 auto; width:80%;">
-			
-				<div class="col-4">
-				
-					<div class="card">
-						<img src="pic/Blank.png" class="card-img-top" alt="image">
-						<div class="card-body">
-							<h5 class="card-title">Technology</h5>
-							<p class="card-text">somethin something</p>
-							</div>
-					</div>
-					
-				</div>
-				
-				<div class="col-4">
-					<div class="card">
-						<img src="pic/Blank.png" class="card-img-top" alt="image">
-						<div class="card-body">
-							<h5 class="card-title">Extracaliculum</h5>
-							<p class="card-text">somethin something</p>
-							</div>
-					</div>
-				</div>
-				
-				
-				
-				
-			</div>
-		
-	</div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <h2><span class="brand-mark" aria-hidden="true">KS</span>Karibu Shule</h2>
+          <p class="mb-0">A short line about the school goes here: who you serve and what you stand for.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Academics.html">Academics</a></li>
+            <li><a href="Students_life.html">Student Life</a></li>
+            <li><a href="About_Us.html">About Us</a></li>
+            <li><a href="Contacts.html">Contacts</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h2>Get in touch</h2>
+          <ul>
+            <li>Address: <em>add address</em></li>
+            <li>Tel: <em>add phone number</em></li>
+            <li>Email: <em>add email</em></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>&copy; <span id="year">2026</span> Karibu Shule. All rights reserved.</span>
+        <span>Powered by Noodles</span>
+      </div>
+    </div>
+  </footer>
 
-	<footer class="footer">
-		<p><center>Powered By Noodles</center></p>
-	</footer>
-</body>	
-	
-
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
 </html>

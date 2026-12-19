@@ -1,128 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
-    
 <head>
-  <title>Contacts</title>
-  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
-  <link rel="stylesheet" type="text/css" href="css/style1.css" />
-  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacts | Karibu Shule</title>
+  <meta name="description" content="Contact Karibu Shule.">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style1.css">
 </head>
-
-
 <body>
 
-	<div class="row">
+  <nav class="navbar navbar-expand-lg site-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <!-- Replace the KS badge with <img src="pic/logo.png" alt="Karibu Shule logo" height="40"> when you have a logo -->
+        <span class="brand-mark" aria-hidden="true">KS</span>Karibu Shule
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="Academics.html">Academics</a></li>
+            <li class="nav-item"><a class="nav-link" href="Students_life.html">Student Life</a></li>
+            <li class="nav-item"><a class="nav-link" href="About_Us.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link active" href="Contacts.html" aria-current="page">Contacts</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-		<div class="col-3">
-		LOGO HERE
-		</div>
-		
-		<div class="col-3">
-		</div>
-		
-		<div class="col-6">
-			<button class="Navbutton" onclick="document.location='index.html'">Home</button>
-			<button class="Navbutton" onclick="document.location='Academics.html'">Academics</button>
-			<button class="Navbutton" onclick="document.location='Students_life.html'">Students Life</button>
-			<button class="Navbutton" onclick="document.location='About_Us.html'">About Us</button>
-			<button class="Navbutton" onclick="document.location='Contacts.html'">Contacts</button>
-		</div>
-		
-	</div>
+  <main>
+    <header class="page-header">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Questions about admissions or anything else? We would love to hear from you.</p>
+      </div>
+    </header>
 
-	<div class="animation">
-		
-			
-	</div>
+    <section class="section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="contact-card">
+              <h2 class="h4 mb-4">Send us a message</h2>
+              <!-- TODO: set action="" to the script or form service that will receive messages -->
+              <form method="post">
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
+                  </div>
+                  <div class="col-sm-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                  </div>
+                  <div class="col-sm-6">
+                    <label for="phone" class="form-label">Phone</label>
+                    <input type="tel" class="form-control" id="phone" name="phone" autocomplete="tel">
+                  </div>
+                  <div class="col-sm-6">
+                    <label for="address" class="form-label">Address</label>
+                    <input type="text" class="form-control" id="address" name="address" autocomplete="street-address">
+                  </div>
+                  <div class="col-12">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input type="text" class="form-control" id="subject" name="subject">
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary btn-lg">Send message</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
 
-	<div> 
-	
-		<p><CENTER>Contacts</CENTER></p>
-		
-		<div class="row">
-		
-			<div class="col-6">
-			
-					<div class="contactform">
-						<form>
-						
-							<div class="form-group">
-								<label>Name</label>
-								<input type="text" class="form-control">	
-							</div>
-							
-							<div class="form-group">	
-								<label>Address</label>
-								<input type="text" class="form-control">	
-							</div>	
-								
-							<div class="form-group">	
-								<label>Email</label>
-								<input type="email" class="form-control">	
-							</div>	
-								
-							<div class="form-group">	
-								<label>Phone</label>
-								<input type="text" class="form-control">	
-							</div>	
-								
-							<div class="form-group">	
-								<label>Subject</label>
-								<input type="text" class="form-control">	
-							</div>	
-								
-							<div class="form-group">	
-								<label>message</label>
-								<textarea class="form-control"></textarea>	
-							</div>	
-								
-							<div>	
-								<input type="submit" name="Submit" value="Submit">	
-							</div>
-						
-						</form>
-				
-					</div>
-			</div>
-		
-			<div class="col-6">
-			
-				<div class="contactform">
-					<p>Address:</p>
-					<p>Tel:</p>
-				</div>
-			
-			</div>
-		
-		</div>
-		
-		
-		
-		
-		<div class="row" style="margin:0 auto; width:80%;">
-			
-				<div class="col-12"  >
-				
-					<div class="card">
-						<img src="pic/Blank.png" class="card-img-top" alt="image" style="height:20rem;">
-						<div class="card-body">
-							<h5 class="card-title">Map</h5>
-							<p class="card-text">Locataion location</p>
-						</div>
-					</div>
-					
-				</div>
-				
-				
-				
-		</div>
-		
-	</div>
+          <div class="col-lg-5">
+            <div class="contact-card">
+              <h2 class="h4 mb-3">Contact details</h2>
+              <ul class="contact-list">
+                <li><span class="icon-badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span><span class="label">Address</span><span class="value placeholder-note">Add the school address</span></span></li>
+                <li><span class="icon-badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 13.5V17a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><span><span class="label">Tel</span><span class="value placeholder-note">Add the phone number</span></span></li>
+                <li><span class="icon-badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><span><span class="label">Email</span><span class="value placeholder-note">Add the email address</span></span></li>
+                <li><span class="icon-badge"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><span class="label">Office hours</span><span class="value placeholder-note">Add opening hours</span></span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
 
-	<footer class="footer">
-		<p><center>Powered By Noodles</center></p>
-	</footer>
-</body>	
-	
+        <h2 class="section-title mt-5 mb-3">Find us</h2>
+        <!-- Replace this box with a Google Maps embed (<iframe>) for the school location -->
+        <div class="map-placeholder">Map location goes here</div>
+      </div>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <h2><span class="brand-mark" aria-hidden="true">KS</span>Karibu Shule</h2>
+          <p class="mb-0">A short line about the school goes here: who you serve and what you stand for.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Academics.html">Academics</a></li>
+            <li><a href="Students_life.html">Student Life</a></li>
+            <li><a href="About_Us.html">About Us</a></li>
+            <li><a href="Contacts.html">Contacts</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h2>Get in touch</h2>
+          <ul>
+            <li>Address: <em>add address</em></li>
+            <li>Tel: <em>add phone number</em></li>
+            <li>Email: <em>add email</em></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>&copy; <span id="year">2026</span> Karibu Shule. All rights reserved.</span>
+        <span>Powered by Noodles</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
 </html>

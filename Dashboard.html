@@ -1,60 +1,67 @@
-
 <!DOCTYPE html>
 <html lang="en">
-    
 <head>
-  <title>Admin</title>
-  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
-  
-  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard | Karibu Shule</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style1.css">
+  <style>
+    body { background: var(--surface); }
+    .admin-bar { background: var(--brand-dark); color: #fff; }
+    .admin-bar .navbar-brand { color: #fff; }
+    .admin-side { background: #fff; border-right: 1px solid rgba(0,0,0,.06); }
+    .admin-side .nav-link { color: var(--ink); border-radius: 8px; padding: .6rem .9rem; }
+    .admin-side .nav-link:hover { background: var(--brand-soft); color: var(--brand); }
+    .admin-side .nav-link.active { background: var(--brand); color: #fff; }
+    .stat { border: 0; border-radius: var(--radius); box-shadow: 0 2px 10px rgba(0,0,0,.05); }
+    .stat .value { font-size: 2rem; font-weight: 700; font-family: Georgia, serif; }
+    .stat .label { color: var(--muted); font-size: .9rem; }
+    @media (min-width: 992px) { .admin-side { min-height: calc(100vh - 64px); } }
+  </style>
 </head>
 <body>
 
+  <nav class="navbar admin-bar px-3" style="height:64px">
+    <a class="navbar-brand d-flex align-items-center" href="Dashboard.html">
+      <span class="brand-mark" aria-hidden="true">KS</span>Admin
+    </a>
+    <div class="d-flex align-items-center gap-3">
+      <a class="link-light small" href="index.html">View site</a>
+      <button class="btn btn-sm btn-accent d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#adminMenu" aria-controls="adminMenu" aria-expanded="false">Menu</button>
+    </div>
+  </nav>
 
-	<div class="row">
-	
-	
-		<div class="col-12">
-		
-			<div class="card">
-				
-					<h1 class="col-2">Admin</h1>
-					
-				
-			</div>
-		
-		</div>
+  <div class="container-fluid">
+    <div class="row">
+      <aside class="col-lg-2 admin-side p-3 collapse d-lg-block" id="adminMenu">
+        <nav class="nav flex-column gap-1" aria-label="Admin">
+          <a class="nav-link active" aria-current="page" href="#">Dashboard</a>
+          <a class="nav-link" href="#">Employees</a>
+          <a class="nav-link" href="#">Students</a>
+          <a class="nav-link" href="#">More</a>
+        </nav>
+      </aside>
 
+      <main class="col-lg-10 p-4">
+        <h1 class="h3 mb-4">Dashboard</h1>
 
-		<div class="col-2">
-			<div class="card" style="height:100vh;">      
-				<button>Dashboard</button>
-				<button>Employees</button>
-				<button>Students</button>
-				<button>More?</button>
-			</div>
-		</div>
-		
-		
-		<div class="col-10">
-			<div class="card" >
-				<p>CONTENT HERE</p>
+        <div class="row g-3 mb-4">
+          <div class="col-sm-6 col-xl-3"><div class="card stat p-3"><span class="label">Students</span><span class="value">&mdash;</span></div></div>
+          <div class="col-sm-6 col-xl-3"><div class="card stat p-3"><span class="label">Employees</span><span class="value">&mdash;</span></div></div>
+          <div class="col-sm-6 col-xl-3"><div class="card stat p-3"><span class="label">Classes</span><span class="value">&mdash;</span></div></div>
+          <div class="col-sm-6 col-xl-3"><div class="card stat p-3"><span class="label">New messages</span><span class="value">&mdash;</span></div></div>
+        </div>
 
-			</div>
-		</div>
+        <div class="card stat p-4">
+          <h2 class="h5">Content</h2>
+          <p class="placeholder-note mb-0">Main dashboard content goes here.</p>
+        </div>
+      </main>
+    </div>
+  </div>
 
-	</div>
-
-
-
-
-
-
-
-
-
-
+  <script src="js/bootstrap.bundle.min.js"></script>
 </body>
-</html> 
-
-
+</html>
